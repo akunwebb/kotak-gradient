@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kotak Gradient</title>
+    <style>
+        /* Gaya untuk kotak utama */
+        .gradient-box {
+            width: 100%;          /* Lebar penuh mengikuti kontainer */
+            max-width: 800px;     /* Batas lebar maksimal */
+            height: 150px;        /* Tinggi kotak */
+            
+            /* Membuat gradasi dari atas (gelap) ke bawah (biru) */
+            background: linear-gradient(to bottom, #fb03e2, #5591f2);
+            
+            /* Opsional: memperhalus tampilan */
+            border-radius: 4px;   
+            margin: 20px auto;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #70e0f6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gradient-box"></div>
+
+</body>
+</html>
